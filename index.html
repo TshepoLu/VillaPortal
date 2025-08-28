@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Villa Bravado Residence Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Villa Bravado</h1>
+    <p class="subtitle">Residence Portal</p>
+  </header>
+
+  <main>
+    <section id="elections-section" style="display:none; text-align:center; margin-top:30px;">
+      <h2>RC Elections Schedule</h2>
+      <img src="IMG-20250826-WA0007.jpg" 
+           alt="RC Elections Schedule">
+    </section>
+
+    <nav>
+      <a href="IMG-20250826-WA0007.jpg" id="elections-tab">RC Elections Schedule</a>
+      <a href="https://forms.gle/wn7hNixqniHTmgVs9" target="_blank">Study log bookings</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfU9hyDtPc4M8xuiEKmB7jDJLKwtOaSauXJTPX42O-3LHT6cA/viewform" target="_blank">Maintenance Requests</a>
+    </nav>
+  </main>
+
+  <footer>
+    &copy; 2025 Villa Bravado Residence • Built to serve our community
+  </footer>
+  
+  
+  <img src ="images%20(8).jpeg"
+       alt= "Villa Logo" id="villalogo">
+
+<script>
+  const tab = document.getElementById('elections-tab');
+  const section = document.getElementById('elections-section');
+
+  tab.addEventListener('click', function(e){
+    e.preventDefault();
+    section.style.display = 'block';
+    section.scrollIntoView({behavior: 'smooth'});
+  });
+</script>
+
+</body>
+</html>
